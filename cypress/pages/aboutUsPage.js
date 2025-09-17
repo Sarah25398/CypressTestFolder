@@ -1,5 +1,5 @@
 import { baseCommands } from '../support/baseCommands'
-import { AboutUSPageUrl, EmailInput, passwordInput } from '../../locators/AboutUsPageLocators'
+import { AboutUSPageUrl, EmailInput, passwordInput } from '../locators/aboutUsLocator'
 import { generateRandomData } from '../support/generateRandomData'
 
 export class AboutUsPage {
