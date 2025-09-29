@@ -11,4 +11,13 @@ describe('Test Case verify About Us Page', () => {
             aboutUsPage.verifyEmailAndPasswordInput();
             aboutUsPage.verifyEnterDataOntoEmailInputAndPassWord();
         })
+    it('verify Login Button', () => {
+        aboutUsPage.verifyLoginButton();
+    })
+    it('clickOntoRegisterLinkAndForgetPassWord', () => {
+        aboutUsPage.clickOntoRegisterLinkAndForgetPassWord();
+    })
+    it.only('loginWithValidCredentials', () => {
+        aboutUsPage.loginWithValidCredentials();
+    })
 })

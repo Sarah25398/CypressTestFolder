@@ -49,12 +49,21 @@ export class baseCommands {
             .should('be.enabled')
             .click();
     }
-
-
-
-
-
-
+    getUrl() {
+        return cy.url().then((url) => {
+            return url;
+        });
+    }
+    getFullListElementTextAndCompare(element) {
+        return cy.get(element).then($list => {
+            Cypress._.times($list.length, (index) => {
+                cy.get(element).eq(index).invoke('text').then((text) => {
+                    cy.log(text);
+                    return text;
+                })
+            })
+        })
+    }
 }
 
 
